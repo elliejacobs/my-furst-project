@@ -27,7 +27,7 @@ function Game() {
 
   // Create new fires at random positions
   const createNewFires = (count: number) => {
-    const newFires = []
+    const newFires: Array<{ id: number; x: number; y: number; size: number }> = []
     for (let i = 0; i < count; i++) {
       newFires.push({
         id: Date.now() + i,
@@ -208,7 +208,10 @@ function Game() {
 
       {!gameActive ? (
         <div className="game-start-screen">
-          <div className="hero-illustration">🚒</div>
+          <div className="hero-illustration">
+            <span className="fire-engine">🚒</span>
+            <span className="hero-cape">🦸</span>
+          </div>
           <h2>Ready to be my hero</h2>
           <p>Help the firefighters put out all the fires!</p>
           <button className="start-button" onClick={startGame}>
