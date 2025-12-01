@@ -209,7 +209,7 @@ function Game() {
       {!gameActive ? (
         <div className="game-start-screen">
           <div className="hero-illustration">🚒</div>
-          <h2>Ready to be a Hero?</h2>
+          <h2>Ready to be my hero</h2>
           <p>Help the firefighters put out all the fires!</p>
           <button className="start-button" onClick={startGame}>
             Start Game
